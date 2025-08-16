@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YouTube Clone</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>YouTube Clone</h1>
+    <input type="text" placeholder="Search..." />
+  </header>
+
+  <main>
+    <section class="video-player">
+      <video id="main-video" controls autoplay>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <section class="video-list">
+      <div class="video-thumb" onclick="changeVideo('https://www.w3schools.com/html/mov_bbb.mp4')">
+        <img src="https://img.youtube.com/vi/tgbNymZ7vqY/mqdefault.jpg" alt="Video 1">
+        <p>Big Buck Bunny</p>
+      </div>
+      <div class="video-thumb" onclick="changeVideo('https://www.w3schools.com/html/movie.mp4')">
+        <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/mqdefault.jpg" alt="Video 2">
+        <p>Sample Movie</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

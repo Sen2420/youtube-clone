@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="login.css">
+
+  <title>Login - YouTube Clone</title>
+  
+</head>
+<body>
+  <div class="login-container">
+    <div class="logo">
+  <i class="fa-brands fa-youtube"></i>
+  <span>YouTube Login</span>
+</div>
+
+    <div class="subtitle">Sign in to your account</div>
+
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Enter email adress" required />
+        <div class="error-message" id="emailError">Enter a valid Gmail address</div>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="At least 8 characters" minlength="8" required />
+        <div class="error-message" id="passwordError">Password must be at least 8 characters</div>
+      </div>
+<div class="bottom">
+          <button type="submit" id="loginBtn" class="login-btn" disabled>Sign In</button>
+    </form>
+    <div class="divider">OR</div>
+<div class="continue">
+    
+<button class="google-btn">
+  <i class="fa-brands fa-google"></i>
+  <span>Continue with Google</span>
+</button>
+</div>
+
+</div> 
+    
+
+  </div>
+
+  <script>
+    const emailInput = document.getElementById('email');
+    const passwordInput = document.getElementById('password');
+    const loginBtn = document.getElementById('loginBtn');
+    const emailError = document.getElementById('emailError');
+    const passwordError = document.getElementById('passwordError');
+
+    function isEmailValid(email) {
+      return email.endsWith("@gmail.com") && email.length > 10;
+    }
+
+    function isPasswordValid(password) {
+      return password.length >= 8;
+    }
+
+    function validateInputs() {
+      const email = emailInput.value.trim();
+      const password = passwordInput.value;
+
+      const validEmail = isEmailValid(email);
+      const validPassword = isPasswordValid(password);
+
+      emailError.classList.toggle("show", !validEmail && email !== "");
+      passwordError.classList.toggle("show", !validPassword && password !== "");
+
+      if (validEmail && validPassword) {
+        loginBtn.disabled = false;
+        loginBtn.classList.add("enabled");
+      } else {
+        loginBtn.disabled = true;
+        loginBtn.classList.remove("enabled");
+      }
+    }
+
+    emailInput.addEventListener("input", validateInputs);
+    passwordInput.addEventListener("input", validateInputs);
+
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const email = emailInput.value.trim();
+      const password = passwordInput.value;
+
+      if (isEmailValid(email) && isPasswordValid(password)) {
+        // Simulate sign in delay, then redirect
+        loginBtn.textContent = "Signing In...";
+        loginBtn.disabled = true;
+
+        setTimeout(() => {
+          window.location.href = "index.html";
+        }, 1000);
+      }
+    });
+  </script>
+</body>
+</html>

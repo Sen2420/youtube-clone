@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Mozilla+Text:wght@200..700&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="youtube.css">
+    <title>YouTube Clone - Icon Navigation</title>
+</head>
+<body>
+    <!-- Top Header -->
+    <header class="header">
+        <div class="header-left">
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="bi bi-youtube"></i></span>
+                <span class="youtube-text"></span> YouTube</p>
+                <small style="display: block; line-height: 0.5;"> <p style="font-weight: 200;">IN</p></small>
+
+            </a>
+        </div>
+
+        <div class="search-container ">
+            <div class="search-wrapper">
+                <input type="text" class="search-input" placeholder="Search" id="searchInput">
+                <button class="search-btn"><i class="bi bi-search"></i></button>
+            </div>
+            <button class="voice-search-btn" title="Search with your voice"><i class="bi bi-mic"></i></button>
+        </div>
+
+        <div class="header-right">
+            <button class="header-icon" title="Create"><i class="bi bi-bag-plus"></i></button>
+            
+            <button class="header-icon" title="YouTube apps">⚏</button>
+            <button class="header-icon" title="Notifications"><i class="bi bi-bell"></i></button>
+            <!-- <button class="header-icon" title="Profile"><i class="bi bi-person-circle"></i></button> -->
+            <a href="login.html"><i class="bi bi-person-circle"></i></a>
+        </div>
+    </header>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Left Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-item active">
+                <div class="sidebar-icon"><i class="bi bi-house-door-fill"></i></div>
+                <span class="sidebar-text">Home</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-tv-fill"></i></div>
+                <span class="sidebar-text">Shorts</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-collection-play"></i></div>
+                <span class="sidebar-text">Subscriptions</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-person-circle"></i></div>
+                <span class="sidebar-text">You</span>
+            </a>
+        </div>
+
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-journals"></i></div>
+                <span class="sidebar-text">Library</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-clock-history"></i></div>
+                <span class="sidebar-text">History</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-camera-reels"></i></div>
+                <span class="sidebar-text">Your videos</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-alarm"></i></div>
+                <span class="sidebar-text">Watch later</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-hand-thumbs-up"></i></div>
+                <span class="sidebar-text">Liked videos</span>
+            </a>
+        </div>
+
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-fire"></i></div>
+                <span class="sidebar-text">Trending</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-cart"></i></div>
+                <span class="sidebar-text">Shopping</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-music-note-beamed"></i></div>
+                <span class="sidebar-text">Music</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-film"></i></div>
+                <span class="sidebar-text">Movies</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon">📡</div>
+                <span class="sidebar-text">Live</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-controller"></i></div>
+                <span class="sidebar-text">Gaming</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-newspaper"></i></div>
+                <span class="sidebar-text">News</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-trophy"></i></div>
+                <span class="sidebar-text">Sports</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-lightbulb-fill"></i></div>
+                <span class="sidebar-text">Learning</span>
+            </a>
+        </div>
+
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-gear"></i></div>
+                <span class="sidebar-text">Settings</span>
+            </a>
+       
+         
+           
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <div class="video-grid">
+            <!-- Sample Videos -->
+         <div class="video-card">
+  <!-- THUMBNAIL WRAPPER -->
+  <div class="video-thumbnail" onclick="playVideo(this, 'Hz-acA-Yxyw')" style="position: relative; cursor: pointer;">
+    
+    <!-- Thumbnail image -->
+    <img src="https://img.youtube.com/vi/Hz-acA-Yxyw/hqdefault.jpg" 
+         alt="Video Thumbnail"
+         class="video-img"
+         width="100%" height="270">
+
+    <!-- Duration overlay -->
+    <div class="video-duration"
+         style="position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.75); color: white; padding: 2px 6px; font-size: 12px; border-radius: 3px;">
+      00:17
+    </div>
+  </div>
+
+  <!-- Video Info -->
+  <div class="video-info">
+    <div class="channel-avatar1"></div>
+    <div class="video-details">z
+      <!-- <a href="shorts2.html"> -->
+        <h3 class="video-title2">
+          Spider-Man: Brand New Day (2026) - Teaser Trailer (4K)
+        </h3>
+      <!-- </a> -->
+      <div class="video-meta">
+        <div class="channel-name">MARVEL SPIDER-MAN</div>
+        <div>430K views • 2 weeks ago</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- power -->
+      
+<div class="video-card">
+  <!-- FIXED HEIGHT VIDEO CONTAINER -->
+  <div class="video-container" style="width: 100%; height: 270px; position: relative; overflow: hidden;">
+    
+    <!-- THUMBNAIL WRAPPER -->
+    <div class="video-thumbnail" onclick="playVideo(this, 'OXHTlMPbX7o')" 
+         style="width: 100%; height: 270; position: relative; cursor: pointer;">
+      
+      <!-- Thumbnail Image -->
+      <img src="https://img.youtube.com/vi/OXHTlMPbX7o/hqdefault.jpg"
+           alt="Video Thumbnail"
+           class="video-img"
+           style="width: 100%; height: 270; object-fit: cover;">
+      
+      <!-- Duration Overlay -->
+      <div class="video-duration"
+           style="position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.75); color: white; padding: 2px 6px; font-size: 12px; border-radius: 3px;">
+        03:29
+      </div>
+    </div>
+  </div>
+
+  <!-- VIDEO INFO -->
+  <div class="video-info">
+    <div class="channel-avatar2"></div>
+    <div class="video-details">
+      <h3 class="video-title3">Powerhouse - Official Lyric Video | Coolie | Superstar Rajinikanth | Sun Pictures | Lokesh | Anirudh</h3>
+      <div class="video-meta">
+        <div class="channel-name">Sun Pictures</div>
+        <div>2.1M views • 3 weeks ago</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+ 
+            
+            
+              <!-- Minnalvala -->
+    <div class="video-card">
+
+  <!-- THUMBNAIL WRAPPER -->
+  <div class="video-thumbnail" onclick="playVideo(this, 'JKIVlNLTauU')" style="position: relative; cursor: pointer;">
+    
+    <!-- Thumbnail image -->
+    <img src="https://img.youtube.com/vi/JKIVlNLTauU/hqdefault.jpg"
+     alt="Video Thumbnail"
+     class="video-thumbnail">
+    
+    <!-- Duration overlay -->
+    <div class="video-duration"
+         style="position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.75); color: white; padding: 2px 6px; font-size: 12px; border-radius: 3px;">
+      05:03
+  </div>
+  </div>
+
+  <!-- Video Info -->
+  <div class="video-info">
+    <div class="channel-avatar3"></div>
+    <div class="video-details">
+      <a href="shorts.html">
+        <h3 class="video-title2">
+          Narivetta - Minnalvala Lyrical | Tovino Thomas, Anuraj Manohar, Jakes Bejoy, Sid Sriram, Sithara
+        </h3>
+      </a>
+      <div class="video-meta">
+        <div class="channel-name">Sony Music</div>
+        <div>890K views • 1 month ago</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ----------------------GOTH -->
+              <div class="video-card">
+  <div class="video-thumbnail" onclick="playVideo(this, 'SKS8uBjYr6I')" style="position: relative; cursor: pointer;">
+    <img src="https://img.youtube.com/vi/SKS8uBjYr6I/hqdefault.jpg" 
+         alt="Video Thumbnail"
+         class="video-img"
+         width="100%" height="270">
+    <div class="video-duration"
+         style="position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.75); color: white; padding: 2px 6px; font-size: 12px; border-radius: 3px;">
+      03:42
+    </div>
+  </div>
+
+  <div class="video-info">
+    <div class="channel-avatar5"></div>
+    <div class="video-details">
+      <h3 class="video-title2">
+       
+Sk NEW (Song + Lyrical)
+      </h3>
+      <div class="video-meta">
+        <div class="channel-name">
+Thinkmusic India
+</div>
+        <div>12M views • 1 year ago</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+            <!-- Virat kohli -->
+
+        <div class="video-card">
+  <div class="video-thumbnail" onclick="playVideo(this, 'Op4GcJB5jTo')" style="position: relative; cursor: pointer;">
+    <img src="https://img.youtube.com/vi/Op4GcJB5jTo/hqdefault.jpg" 
+         alt="Video Thumbnail"
+         class="video-img"
+         width="100%" height="270">
+    <div class="video-duration"
+         style="position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.75); color: white; padding: 2px 6px; font-size: 12px; border-radius: 3px;">
+      02:16
+    </div>
+  </div>
+
+  <div class="video-info">
+    <div class="channel-avatar4"></div>
+    <div class="video-details">
+      <h3 class="video-title2">
+       
+AI Pavangal /gopi & sudhakar 
+      </h3>
+      <div class="video-meta">
+        <div class="channel-name">
+Parithabangal
+</div>
+          <div> 857K subscribers</div>
+        <div>8.5M views • 2 years ago</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- weekend -->
+<div class="video-card">
+  <!-- THUMBNAIL WRAPPER -->
+  <div class="video-thumbnail" onclick="playVideo(this, 'w-VgEBeUcm4')" style="position: relative; cursor: pointer;">
+    <img src="https://img.youtube.com/vi/w-VgEBeUcm4/hqdefault.jpg" 
+         alt="Video Thumbnail"
+         class="video-img"
+         width="100%" height="270">
+    <div class="video-duration"
+         style="position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.75); color: white; padding: 2px 6px; font-size: 12px; border-radius: 3px;">
+      03:20
+    </div>
+  </div>
+
+  <!-- Video Info -->
+  <div class="video-info">
+    <div class="channel-avatar1"></div>
+    <div class="video-details">
+      <h3 class="video-title2">
+      Breaking | Cody IS DESTROYED BY BROCK
+      <div class="video-meta">
+        <div class="channel-name">
+WWE ENTERTAINMENT
+</div>
+        <div>1.2M views • 4 years ago</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function playVideo(thumbnailDiv, videoId) {
+    const iframe = document.createElement('iframe');
+    iframe.width = "100%";
+    iframe.height = "270";
+    iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+    iframe.frameBorder = "0";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+    iframe.allowFullscreen = true;
+
+    // Replace thumbnail with video
+    thumbnailDiv.replaceWith(iframe);
+  }
+</script>
+
+
+<!---------------------------- lana -->
+
+<!-- Video Card -->
+<div class="video-card">
+  <!-- Thumbnail with Click -->
+  <div class="video-thumbnail" onclick="playVideo(this, 'TdrL3QxjyVw')" style="position: relative; cursor: pointer;">
+    <img src="https://img.youtube.com/vi/TdrL3QxjyVw/hqdefault.jpg" 
+         alt="Video Thumbnail"
+         class="video-img"
+         width="100%" height="270">
+    <div class="video-duration"
+         style="position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.75); color: white; padding: 2px 6px; font-size: 12px; border-radius: 3px;">
+      04:31
+    </div>
+  </div>
+
+  <!-- Video Info -->
+  <div class="video-info">
+    <div class="channel-avatar1"></div>
+    <div class="video-details">
+      <h3 class="video-title2">
+        Mark Ronson - Uptown Funk (Official Video) ft. Bruno Mars
+      </h3>
+      <div class="video-meta">
+        <div class="channel-name">Mark Ronson</div>
+        <div>4.9B views • 9 years ago</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+            <div class="video-card">
+                <div class="video-thumbnail">
+                     <img src="https://img.youtube.com/vi/Epit6DSq_ww/hqdefault.jpg" 
+         alt="Video Thumbnail"
+         class="video-img"
+         width="100%" height="220 ">
+                    <div class="video-duration" style="position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.75); color: white; padding: 2px 6px; font-size: 12px; border-radius: 3px;">   
+                     31:22</div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"></div>
+                    <div class="video-details">
+                        <h3 class="video-title">Fitness Workout - Full Body Training at Home</h3>
+                        <div class="video-meta">
+                            <div class="channel-name">Fitness First</div>
+                            <div>567K views • 3 days ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        
+        function playVideo(thumbnailDiv, videoId) {
+    const iframe = document.createElement('iframe');
+    iframe.width = "100%";
+    iframe.height = "270";
+    iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&controls=1`;
+    iframe.frameBorder = "0";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+
+    // Replace thumbnail with the video player
+    thumbnailDiv.parentNode.replaceChild(iframe, thumbnailDiv);
+  }
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const sidebar = document.getElementById('sidebar');
+        const mainContent = document.getElementById('mainContent');
+        const sidebarOverlay = document.getElementById('sidebarOverlay');
+
+        let isSidebarExpanded = false;
+
+        menuBtn.addEventListener('click', () => {
+            if (window.innerWidth <= 768) {
+                // Mobile behavior - slide in/out
+                sidebar.classList.toggle('mobile-open');
+                sidebarOverlay.classList.toggle('active');
+            } else {
+                // Desktop behavior - expand/collapse
+                isSidebarExpanded = !isSidebarExpanded;
+                sidebar.classList.toggle('expanded', isSidebarExpanded);
+                mainContent.classList.toggle('expanded', isSidebarExpanded);
+            }
+        });
+
+        // Close sidebar when clicking overlay on mobile
+        sidebarOverlay.addEventListener('click', () => {
+            sidebar.classList.remove('mobile-open');
+            sidebarOverlay.classList.remove('active');
+        });
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                sidebar.classList.remove('mobile-open');
+                sidebarOverlay.classList.remove('active');
+            }
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+
+        searchBtn.addEventListener('click', () => {
+            const query = searchInput.value.trim();
+            if (query) {
+                console.log('Searching for:', query);
+                // Add your search logic here
+            }
+        });
+
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                const query = searchInput.value.trim();
+                if (query) {
+                    console.log('Searching for:', query);
+                    // Add your search logic here
+                }
+            }
+        });
+
+        // Sidebar item click handling
+        document.querySelectorAll('.sidebar-item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // Remove active class from all items
+                document.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
+                
+                // Add active class to clicked item
+                item.classList.add('active');
+                
+                // Close mobile sidebar after selection
+                if (window.innerWidth <= 768) {
+                    sidebar.classList.remove('mobile-open');
+                    sidebarOverlay.classList.remove('active');
+                }
+            });
+        });
+
+        // Video card click handling
+        document.querySelectorAll('.video-card').forEach(card => {
+            card.addEventListener('click', () => {
+                console.log('Video clicked');
+                // Add video player logic here
+            });
+        });
+    </script>
+</body>
+</html>

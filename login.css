@@ -1,0 +1,117 @@
+     body {
+      margin: 0;
+      font-family: sans-serif;
+      background: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-container {
+      background-color: #d4e6e6;
+      padding: 30px;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 350px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+      color: #be0404;
+      padding: 60px;
+      padding-bottom: 80px;
+    }
+
+    .logo {
+      color: #ff0000;
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .subtitle {
+      color: #eb1515;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #444;
+      border-radius: 6px;
+      background-color: #2c2c2c;
+      color: #fff;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: #ff0000;
+    }
+
+    .error-message {
+      color: #e74c3c;
+      font-size: 13px;
+      display: none;
+      margin-top: 5px;
+    }
+
+    .error-message.show {
+      display: block;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: #160202;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 20px;
+      
+    }
+    .login-btn:hover{
+      background-color: #ff0000;
+    }
+    
+/* 
+    .login-btn:disabled {
+      background-color: #333;
+      cursor: not-allowed;
+    } */
+
+    .login-btn.enabled {
+      background-color: #ff0000;
+    }
+
+    .divider {
+      text-align: center;
+      color: #de0909;
+      margin: 15px 0;
+      font-size: small;
+    }
+
+    .google-btn {
+      background: #140202;
+      border: 1px solid #444;
+      padding: 12px;
+      width: 100%;
+      border-radius: 6px;
+      color: #fff;
+      cursor: pointer;
+      margin-bottom: -60px;
+    }
+    .bottom{
+        margin-top: 20px;
+    }
+  

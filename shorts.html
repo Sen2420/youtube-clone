@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Mozilla+Text:wght@200..700&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>YouTube Clone - Icon Navigation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', 'Arial', sans-serif;
+            background-color: #0f0f0f;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Top Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 56px;
+            background-color: #0f0f0f;
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            z-index: 2000;
+            border-bottom: 1px solid #303030;
+        }
+
+
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .menu-btn {
+            background: none;
+            border: none;
+            color: #ffffff;
+            font-size: 18px;
+            width: 30px;
+            cursor: pointer;
+            padding: 8px6px 8px 6px;
+            border-radius: 50%;
+
+            transition: background-color 0.2s;
+        }
+
+        .menu-btn:hover {
+            background-color: #303030;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-left: 15 px;
+            text-decoration: none;
+            color: #ffffff;
+            margin-left: 25px;
+            margin-top: 5px;
+        }
+
+        .logo-icon {
+            font-size: 34px;
+            color: #ff0000;
+        }
+
+        .logo-text {
+            font-size: 18px;
+            font-weight: 500;
+            letter-spacing: -0.5px;
+        }
+ 
+        /* Search Bar */
+        .search-container {
+            flex: 1;
+            max-width: 600px;
+            margin: 0 40px;
+            display: flex;
+            align-items: end;
+            margin-left: 260px;
+            margin-right: 250px;
+            height: -10px;
+            
+        }
+
+        .search-wrapper {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            background-color: #121212;
+            border: 1px solid #303030;
+            border-radius: 40px;
+            overflow: hidden;
+            margin-left: 100px;
+        }
+
+        .search-input {
+            flex: 1;
+            background: none;
+            border: none;
+            color: #ffffff;
+            padding: 12px 16px;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .search-input::placeholder {
+            color: #717171;
+        }
+
+        .search-wrapper:focus-within {
+            border-color: #1c62b9;
+        }
+
+        .search-btn {
+            background-color: #303030;
+            border: none;
+            padding: 12px 16px;
+            cursor: pointer;
+            color: #ffffff;
+            font-size: 16px;
+            transition: background-color 0.2s;
+        }
+        .youtube-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 1 00;
+  color: white;
+  margin-left: 8px;
+  letter-spacing: -0.5px;
+}
+
+
+        .search-btn:hover {
+            background-color: #404040;
+        }
+
+        .voice-search-btn {
+            margin-left: 16px;
+             background-color: #303030;
+            border: none;
+            color: #ffffff;
+            font-size: 16px;
+            padding: 12px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .voice-search-btn:hover {
+            background-color: #303030;
+        }
+
+        /* Header Right */
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .special{
+            font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+        }
+        .strong{
+            font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+        }
+
+        .header-icon {
+            background: none;
+            border: none;
+            color: #ffffff;
+            font-size: 18px;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 50%;
+            transition: background-color 0.2s;
+        }
+
+        .header-icon:hover {
+            background-color: #303030;
+        }
+
+        .profile-pic {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            cursor: pointer;
+        }
+
+        /* Left Sidebar - Icon Style */
+        .sidebar {
+            position: fixed;
+            left: 0;
+            top: 56px;
+            width: 72px;
+            height: calc(100vh - 56px);
+            background-color: #0f0f0f;
+            overflow-y: auto;
+            z-index: 1000;
+            transition: width 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .sidebar.expanded {
+            width: 240px;
+        }
+
+        .sidebar-section {
+            padding: 4px 0;
+            border-bottom: 1px solid #303030;
+        }
+
+        .sidebar-section:last-child {
+            border-bottom: none;
+        }
+
+        .sidebar-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 16px 0 14px;
+            color: #ffffff;
+            text-decoration: none;
+            transition: all 0.2s;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .sidebar.expanded .sidebar-item {
+            flex-direction: row;
+            padding: 10px 24px;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        .sidebar-item:hover {
+            background-color: #272727;
+        }
+
+        .sidebar-item.active {
+            background-color: #272727;
+            font-weight: 500;
+        }
+
+        .sidebar-icon {
+            width: 24px;
+            height: 24px;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 6px;
+        }
+
+        .sidebar.expanded .sidebar-icon {
+            margin-bottom: 0;
+            margin-right: 24px;
+            font-size: 20px;
+        }
+
+        .sidebar-text {
+            font-size: 10px;
+            font-weight: 400;
+            text-align: center;
+            line-height: 1.2;
+            max-width: 64px;
+            word-wrap: break-word;
+        }
+
+        .sidebar.expanded .sidebar-text {
+            font-size: 14px;
+            text-align: left;
+            max-width: none;
+        }
+
+        /* Special styling for red record button */
+        .sidebar-item.record .sidebar-icon {
+            color: #ff0000;
+            background-color: #ff0000;
+            border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            font-size: 16px;
+            color: #ffffff;
+        }
+
+        .sidebar.expanded .sidebar-item.record .sidebar-icon {
+            width: 24px;
+            height: 24px;
+            font-size: 14px;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 72px;
+            margin-top: 56px;
+            padding: 24px;
+            transition: margin-left 0.3s ease;
+            margin-bottom: -50px;
+        }
+
+        .main-content.expanded {
+            margin-left: 240px;
+        }
+
+        /* Video Grid */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            gap: 20px;
+        }
+
+        .video-card {
+            background-color: #0f0f0f;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .video-card:hover {
+            transform: scale(1.02);
+        }
+
+        .video-thumbnail {
+            width: 100%;
+            height: 270px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .video-duration {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .video-img {
+  object-fit: cover;
+  width: 100%;
+  height: 270px;
+  display: block;
+  border-radius: 6px;
+}
+
+
+        .video-info {
+            display: flex;
+            gap: 12px;
+        }
+        .main-content{
+            margin-top: 70px;
+            margin-left: 80px;
+        }
+
+        .channel-avatar {
+            width: 36px;
+            height: 36px;
+            background-image: url();
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ff9a56, #ffad56);
+            flex-shrink: 0;
+        }
+        .channel-avatar1 {
+            width: 36px;
+            height: 30px;
+            background-image: url(spi.jpg);
+            background-size:cover;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            /* background: linear-gradient(45deg, #ff9a56, #ffad56); */
+            flex-shrink: 0;
+        }
+        .channel-avatar2 {
+            width: 36px;
+            height: 36px;
+            background-image: url(sun2.png);
+            border-radius: 50%;
+            margin-top:8px;
+            background-size: cover;
+            /* background: linear-gradient(45deg, #ff9a56, #ffad56); */
+            flex-shrink: 0;
+        }
+        .channel-avatar3 {
+            width: 36px;
+            height: 36px;
+            background-image: url(sony\ music.jpg);
+            background-size: cover;
+            border-radius: 50%;
+            /* background: linear-gradient(45deg, #ff9a56, #ffad56); */
+            flex-shrink: 0;
+        }
+        .channel-avatar4 {
+            width: 36px;
+            height: 36px;
+            background-image: url(prime\ video\ logo.png);
+            background-size: cover;
+            border-radius: 50%;
+            /* background: linear-gradient(45deg, #ff9a56, #ffad56); */
+            flex-shrink: 0;
+        }
+        .channel-avatar5 {
+            width: 36px;
+            height: 36px;
+            background-image: url(goth.jpg);
+            background-size: cover;
+            border-radius: 50%;
+            /* background: linear-gradient(45deg, #ff9a56, #ffad56); */
+            flex-shrink: 0;
+        }
+        .video-thumbnail {
+  width: 100%;
+  height: 270px; /* or whatever fixed height you want */
+  object-fit: cover;
+  display: block;
+}
+
+        
+        
+
+
+        .video-details {
+            flex: 1;
+            min-width: 0;
+        }
+       .video-title {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 6px;
+    color: #ffffff;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+       .video-title2 {
+        all: unset;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 6px;
+    color: #ffffff;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+       .video-title3 {
+        all: unset;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 6px;
+    color: #ffffff;
+    display: -webkit-box;
+    margin-top: 10px;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none !important;
+    color: #ffffff !important;
+}
+
+        .video-meta {
+            font-size: 14px;
+            color: #aaaaaa;
+            line-height: 1.4;
+        }
+
+        .channel-name {
+            margin-top: 4px;
+            margin-bottom: 6px;
+            color: #aaaaaa;
+        }
+
+        .channel-name:hover {
+            color: #ffffff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .search-container {
+                margin: 0 16px;
+            }
+            
+            .video-grid {
+                grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+                gap: 18px;
+                margin: 50px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                margin-left: 0;
+                padding: 16px;
+            }
+
+            .sidebar {
+                transform: translateX(-72px);
+            }
+
+            .sidebar.mobile-open {
+                transform: translateX(0);
+            }
+
+            .search-container {
+                margin: 0 5px;
+                margin-left: 60px;
+            }
+
+            .voice-search-btn {
+                display: none;
+            }
+
+            .video-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .header-right .header-icon:not(:last-child) {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header {
+                padding: 0 8px;
+            }
+
+            .search-container {
+                margin: 0 4px;
+            }
+
+            .logo-text {
+                display: none;
+            }
+
+            .video-thumbnail {
+                height: 180px;
+            }
+        }
+
+        /* Overlay for mobile sidebar */
+        .sidebar-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+        }
+
+        .sidebar-overlay.active {
+            display: block;
+        }
+
+        /* Scrollbar styling */
+        .sidebar::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .sidebar::-webkit-scrollbar-track {
+            background: #0f0f0f;
+        }
+
+        .sidebar::-webkit-scrollbar-thumb {
+            background: #303030;
+            border-radius: 2px;
+        }
+
+        .sidebar::-webkit-scrollbar-thumb:hover {
+            background: #404040;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .signin-button {
+  background-color: #0f0f0f; /* YouTube blue */
+  /* color: #065fd4 ; */
+  border: 2px solid #065fd4;
+  
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+}
+
+.signin-button:hover {
+  background-color: #054cb1; /* Darker on hover */
+}
+
+
+        .login-prompt {
+            background-color: #272727;
+            border-radius: 12px;
+            padding: 48px 40px;
+            text-align: center;
+            margin-left: 600px;
+            margin-top: 100px;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .login-prompt h2 {
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 16px;
+            color: #fff;
+            line-height: 1.3;
+        }
+
+        .login-prompt p {
+            font-size: 14px;
+            color: #aaa;
+            line-height: 1.4;
+            margin-bottom: 0;
+        }
+
+        /* Optional: Add some hover effect */
+        .login-prompt:hover {
+            background-color: #2d2d2d;
+            transition: background-color 0.2s ease;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .login-prompt {
+                padding: 32px 24px;
+                margin: 20px;
+            }
+            
+            .login-prompt h2 {
+                font-size: 20px;
+            }}
+    </style>
+</head>
+<body>
+    <!-- Top Header -->
+    <header class="header">
+        <div class="header-left">
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="bi bi-youtube"></i></span>
+                <span class="youtube-text"></span> YouTube</p>
+                <small style="display: block; line-height: 0.5;"> <p style="font-weight: 200;">IN</p></small>
+
+            </a>
+        </div>
+
+        <div class="search-container ">
+            <div class="search-wrapper">
+                <input type="text" class="search-input" placeholder="Search" id="searchInput">
+                <button class="search-btn"><i class="bi bi-search"></i></button>
+            </div>
+            <button class="voice-search-btn" title="Search with your voice"><i class="bi bi-mic"></i></button>
+        </div>
+
+        <div class="header-right">
+            <button class="header-icon" title="Create"><i class="bi bi-bag-plus"></i></button>
+            <button class="header-icon" title="YouTube apps">⚏</button>
+            <button class="header-icon" title="Notifications"><i class="bi bi-bell"></i></button>
+            <!-- <button class="header-icon" title="logo-icon"><i class="bi bi-person-circle"></i></button> -->
+            <a href="login.html"  class="signin-button" onclick="delayedRedirect(event)">Sign in</a>
+        </div>
+    </header>
+
+
+    
+                <div class="login-prompt">
+        <h2>Try searching to get started</h2>
+        <p>Sign to start watching videos to help us build a feed of videos you'll love.</p>
+    </div>
+       
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Left Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-item active">
+                <div class="sidebar-icon"><i class="bi bi-house-door-fill"></i></div>
+                <span class="sidebar-text">Home</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-tv-fill"></i></div>
+                <span class="sidebar-text">Shorts</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-collection-play"></i></div>
+                <span class="sidebar-text">Subscriptions</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-person-circle"></i></div>
+                <span class="sidebar-text">You</span>
+            </a>
+        </div>
+
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-journals"></i></div>
+                <span class="sidebar-text">Library</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-clock-history"></i></div>
+                <span class="sidebar-text">History</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-camera-reels"></i></div>
+                <span class="sidebar-text">Your videos</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-alarm"></i></div>
+                <span class="sidebar-text">Watch later</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-hand-thumbs-up"></i></div>
+                <span class="sidebar-text">Liked videos</span>
+            </a>
+        </div>
+
+        <nav class="sidebar-section">
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-fire"></i></div>
+                <span class="sidebar-text">Trending</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-cart"></i></div>
+                <span class="sidebar-text">Shopping</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-music-note-beamed"></i></div>
+                <span class="sidebar-text">Music</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-film"></i></div>
+                <span class="sidebar-text">Movies</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon">📡</div>
+                <span class="sidebar-text">Live</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-controller"></i></div>
+                <span class="sidebar-text">Gaming</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-newspaper"></i></div>
+                <span class="sidebar-text">News</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-trophy"></i></div>
+                <span class="sidebar-text">Sports</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-lightbulb-fill"></i></div>
+                <span class="sidebar-text">Learning</span>
+            </a>
+             <div class="sidebar-section">
+            <a href="#" class="sidebar-item">
+                <div class="sidebar-icon"><i class="bi bi-gear"></i></div>
+                <span class="sidebar-text">Settings</span>
+            </a>
+        </div>
+    </nav>
+     <!-- Main content area -->
+    <div class="container">
+        <div class="login-prompt">
+            <h2>Try searching to get started</h2>
+            <!-- <p>Sign up to start watching videos to help us build a feed of videos you'll love.</p> -->
+        </div>
+    </div>
+  <script>
+  function delayedRedirect(event) {
+    event.preventDefault(); // Prevent immediate navigation
+    setTimeout(function() {
+      window.location.href = event.target.href;
+    }, 500); // 1000 ms = 1 second delay
+  }
+</script>
+
+       
+
+    
+    <!-- <style>
+         {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: #0f0f0f;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .login-prompt {
+            background-color: #272727;
+            border-radius: 12px;
+            padding: 48px 40px;
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .login-prompt h2 {
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 16px;
+            color: #fff;
+            line-height: 1.3;
+        }
+
+        .login-prompt p {
+            font-size: 14px;
+            color: #aaa;
+            line-height: 1.4;
+            margin-bottom: 0;
+        }
+
+        /* Optional: Add some hover effect */
+        .login-prompt:hover {
+            background-color: #2d2d2d;
+            transition: background-color 0.2s ease;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .login-prompt {
+                padding: 32px 24px;
+                margin: 20px;
+            }
+            
+            .login-prompt h2 {
+                font-size: 20px;
+            }
+        } */
+  
+     --> -->
+
